@@ -1,0 +1,105 @@
+.update-role-page {
+  padding: 40px 20px;
+  min-height: calc(100vh - 100px);
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.update-role-card {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.update-role-card h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.current-role {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+  border-left: 4px solid #007bff;
+}
+
+.current-role p {
+  margin: 0.75rem 0;
+  font-size: 1.1rem;
+}
+
+.role-badge {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.role-badge.admin {
+  background: #d4edda;
+  color: #155724;
+  border: 2px solid #28a745;
+}
+
+.role-badge.customer {
+  background: #d1ecf1;
+  color: #0c5460;
+  border: 2px solid #17a2b8;
+}
+
+.update-section {
+  padding: 1.5rem;
+  background: #fff3cd;
+  border: 2px solid #ffc107;
+  border-radius: 10px;
+}
+
+.update-section h2 {
+  margin-top: 0;
+  color: #856404;
+}
+
+.update-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.update-section li {
+  padding: 0.5rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.update-section li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #28a745;
+  font-weight: bold;
+}
+
+.btn-large {
+  width: 100%;
+  padding: 12px 24px;
+  font-size: 1.1rem;
+  margin-top: 1rem;
+}
+
+.info-section {
+  padding: 1.5rem;
+  background: #d4edda;
+  border: 2px solid #28a745;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.info-section button {
+  margin-top: 1rem;
+}
+
